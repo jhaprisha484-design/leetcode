@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/jhaprisha484-design/leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/jhaprisha484-design/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0036-valid-sudoku](https://github.com/jhaprisha484-design/leetcode/tree/master/0036-valid-sudoku) |
+| [0041-first-missing-positive](https://github.com/jhaprisha484-design/leetcode/tree/master/0041-first-missing-positive) |
 | [0128-longest-consecutive-sequence](https://github.com/jhaprisha484-design/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/jhaprisha484-design/leetcode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/jhaprisha484-design/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/jhaprisha484-design/leetcode/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/jhaprisha484-design/leetcode/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/jhaprisha484-design/leetcode/tree/master/0036-valid-sudoku) |
+| [0041-first-missing-positive](https://github.com/jhaprisha484-design/leetcode/tree/master/0041-first-missing-positive) |
 | [0128-longest-consecutive-sequence](https://github.com/jhaprisha484-design/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/jhaprisha484-design/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0189-rotate-array](https://github.com/jhaprisha484-design/leetcode/tree/master/0189-rotate-array) |
